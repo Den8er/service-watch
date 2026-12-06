@@ -1,0 +1,13 @@
+services:
+  target:
+    image: nginx:alpine
+  monitor:
+    image: python:3.12-slim
+    depends_on: [target]
+    working_dir: /app
+    volumes:
+      - ./watch.py:/app/watch.py:ro
+      - history:/data
+    command: ["python", "watch.py", "http://target", "--database", "/data/watch.db"]
+volumes:
+  history: {}
