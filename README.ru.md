@@ -4,7 +4,7 @@
 
 От первого сбоя до восстановления сервиса оплаты. Монитор сохраняет историю проверок и инцидентов в SQLite.
 
-[![Состояние сервиса](docs/preview.png)](https://den8er.github.io/service-watch/?lang=ru)
+[![Состояние сервиса](docs/preview-ru.png)](https://den8er.github.io/service-watch/?lang=ru)
 
 ## Воспроизвести инцидент
 
